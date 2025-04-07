@@ -1,0 +1,142 @@
+.part1{
+  background: linear-gradient(to top, #09203f 0%, #537895 100%);
+  color: wheat;
+  text-align: center;
+  padding: 10vw 0;
+}
+
+.logo{
+  width: 20vw;
+  height: 20vw;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.part1 h1{
+  font-size: 2vw;
+}
+
+.part1 h2{
+  font-size: 1.5vw;
+}
+
+.part1 h3{
+  font-family: 'Pixelify sans', sans-serif;
+  font-size: 1.2vw;
+}
+
+.showcase-text{
+  font-size: 2vw;
+  margin-top: 7vw;
+}
+
+.part4,
+.part3,
+.part2{
+  text-align: center;
+  margin: 5vw 10vw 20vw 10vw;
+}
+
+.part5 h2,
+.part4 h2,
+.part3 h2,
+.part2 h2{
+  font-size: 1.5vw;
+  font-family: monospace, sans-serif;
+}
+
+.wallpaper{
+  width: 30vw;
+  margin: 2vw;
+  box-shadow: 30px 5px 7px rgb(170, 170, 170);
+  cursor: pointer;
+}
+
+.sprite:hover,
+.icon:hover,
+.portrait:hover,
+.wallpaper:hover{
+  transform: scale(1.1);
+}
+
+.portrait{
+  width: 25vw;
+  height: 30vw;
+  margin: 2vw;
+  box-shadow: 30px 5px 7px rgb(170, 170, 170);
+  cursor: pointer;
+}
+
+.icon{
+  width: 15vw;
+  margin: 1vw;
+  cursor: pointer;
+  filter: drop-shadow(30px 10px 15px rgba(0, 0, 0, 0.5));
+}
+
+.sprites{
+  padding: 3vw 0;
+}
+
+.sprite{
+  width: 10vw;
+  margin: 3vw;
+  cursor: pointer;
+  filter: drop-shadow(30px 10px 15px rgba(0, 0, 0, 0.5));
+}
+
+.assets{
+  display: flex;
+  align-items: start;
+  justify-content: center;
+}
+
+.asset{
+  width: 25vw;
+  margin: 3vw;
+  cursor: pointer;
+  filter: drop-shadow(30px 10px 15px rgba(0, 0, 0, 0.5));
+}
+
+.death-gif{
+  width: 50vw;
+}
+
+.aboutme{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  padding: 4vw;
+}
+
+.tala-gif{
+  width: 20vw;
+  margin: 0 5vw;
+}
+
+.aboutme .text{
+  display: flex;
+  flex-direction: column;
+  text-align: start;
+  padding: 0;
+  margin: 0;
+}
+
+.text h3{
+  font-size: 2vw;
+  font-family: monospace, sans-serif;
+  margin: 2vw 0;
+}
+
+.text p{
+  font-size: 1.5vw;
+  font-weight: 600;
+  font-family: monospace, sans-serif;
+  margin: 0;
+}
+
+.part5{
+  text-align: center;
+  margin: 5vw 10vw 5vw 10vw;
+}
