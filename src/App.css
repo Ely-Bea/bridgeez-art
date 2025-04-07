@@ -52,6 +52,7 @@
   cursor: pointer;
 }
 
+.asset:hover,
 .sprite:hover,
 .icon:hover,
 .portrait:hover,

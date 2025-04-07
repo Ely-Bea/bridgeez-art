@@ -1,4 +1,5 @@
 {
+  "homepage": "https://Ely-Bea.github.io/bridgeez-art",
   "name": "personalportfolio",
   "private": true,
   "version": "0.0.0",
@@ -6,6 +7,8 @@
   "scripts": {
     "dev": "vite --host",
     "build": "vite build",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist",
     "lint": "eslint .",
     "preview": "vite preview"
   },
