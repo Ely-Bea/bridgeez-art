@@ -32,7 +32,7 @@ import sprite4 from './assets/sprite4.png'
 import cityroad1 from './assets/cityroad1.png'
 import cityroad2 from './assets/cityroad2.png'
 import death from './assets/death.gif'
-import tala from './assets/tala.gif'
+import tala from './assets/Tala.gif'
 import './App.css';
 
 function App() {
